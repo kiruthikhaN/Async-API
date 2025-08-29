@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asynchronus API</title>
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     
+    <div class="header">
+        <img src="https://logos-world.net/wp-content/uploads/2020/04/Netflix-Emblem.jpg" alt="" class="logo">
+        <h2 class="text-white text-2xl font-bold mt-5">Unlimited movies, TV shows and more</h2>
+        <p class="text-white mt-3 text-lg"> Ready to watch? Enter your movie name and check if its a good choice!</p>
+        <div class="flex">
+            <input class="text-white" type="text" placeholder="search a movie..." id="movieName">
+            <button class="btn" onclick="search()">Search Movie</button>
+        </div>
+    </div>
+    
+
+    <div id="container" class="w-1/2 mx-auto mt-16 ">
+        <div class="flex gap-20 text-gray-200 justify-center">
+            <div>   
+                <h1 id="title" class="text-2xl text-white font-bold">The Avengers</h1>
+                <p id="desc" class="text-md text-gray-300">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas aliquam inventore asperiores a cumque, porro eum cupiditate ipsum fuga nemo.</p>
+                <p class="my-1">Actors: <span class="text-gray-200" id="actors"></span></p>
+                <p class="my-1">Directors:<span class="text-gray-200" id="directors"></span></p>
+                <p class="my-1">Awards:<span class="text-gray-200" id="awards"></span></p>
+                <p class="my-1">Box Office collection:<span class="text-gray-200" id="collection"></span></p>
+                <p class="my-1">Langugaes:<span class="text-gray-200" id="ln"></span></p>
+                <p class="my-1">IMDB Ratings: <span class="text-gray-200" id="ratings"></span></p>
+                <p class="my-1">Genre: <span class="text-gray-200" id="genre"></span></p>   
+
+            </div>
+            <div class="banner">
+                 <img id="poster" class="rounded-xl" src="https://m.media-amazon.com/images/M/MV5BNWMwODYyMjQtMTczMi00NTQ1LWFkYjItMGJhMWRkY2E3NDAyXkEyXkFqcGc@._V1_SX300.jpg" alt="">
+                <div id="suggestion" class="suggestion">Worth Watching</div>
+            </div>
+        </div>    
+    </div>
+            <h1 class="text-3xl font-bold text-center my-36 text-gray-100" id="error"></h1>
+
+    <script src="app.js"></script>
+</body>
+</html>
